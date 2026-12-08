@@ -3,7 +3,7 @@
 %define devname	%mklibname openshot-audio -d
 
 Name:		libopenshot-audio
-Version:	1.0.2
+Version:	1.2.0
 Release:	1
 Summary:	OpenShot Audio Library
 License:	GPLv3+
